@@ -1,0 +1,139 @@
+.category-container{
+
+padding:30px;
+
+background:#f5f7fb;
+
+min-height:100vh;
+
+}
+
+.page-header{
+
+margin-bottom:25px;
+
+}
+
+.page-header h2{
+
+margin:0;
+
+color:#1f2937;
+
+}
+
+.page-header p{
+
+color:#6b7280;
+
+margin-top:5px;
+
+}
+
+.category-form{
+
+display:grid;
+
+grid-template-columns:2fr 1fr 1fr;
+
+gap:15px;
+
+background:white;
+
+padding:20px;
+
+border-radius:12px;
+
+box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+margin-bottom:25px;
+
+}
+
+.category-form input,
+
+.category-form select{
+
+padding:12px;
+
+border:1px solid #ccc;
+
+border-radius:8px;
+
+}
+
+.category-form button{
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
+
+.category-table{
+
+width:100%;
+
+border-collapse:collapse;
+
+background:white;
+
+box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+}
+
+.category-table th{
+
+background:#2563eb;
+
+color:white;
+
+padding:15px;
+
+}
+
+.category-table td{
+
+padding:14px;
+
+text-align:center;
+
+border-bottom:1px solid #eee;
+
+}
+
+.category-table button{
+
+margin:4px;
+
+padding:8px 14px;
+
+border:none;
+
+border-radius:6px;
+
+cursor:pointer;
+
+}
+
+.category-table button:first-child{
+
+background:#f59e0b;
+
+color:white;
+
+}
+
+.category-table button:last-child{
+
+background:#ef4444;
+
+color:white;
+
+}

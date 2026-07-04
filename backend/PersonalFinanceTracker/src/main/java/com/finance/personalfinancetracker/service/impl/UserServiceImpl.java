@@ -1,0 +1,38 @@
+package com.finance.personalfinancetracker.service.impl;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.finance.personalfinancetracker.entity.User;
+import com.finance.personalfinancetracker.repository.UserRepository;
+import com.finance.personalfinancetracker.service.UserService;
+
+@Service
+public class UserServiceImpl implements UserService {
+
+    @Autowired
+    private UserRepository userRepository;
+
+    @Override
+    public User registerUser(User user) {
+        return userRepository.save(user);
+        
+    }
+    
+    @Override
+    public boolean emailExists(String email) {
+        return userRepository.findByEmail(email).isPresent();
+    }
+    
+    @Override
+    public User loginUser(String email, String password) {
+
+        User user = userRepository.findByEmail(email).orElse(null);
+
+        if (user != null && user.getPassword().equals(password)) {
+            return user;
+        }
+
+        return null;
+    }
+}

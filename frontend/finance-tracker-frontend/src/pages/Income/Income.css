@@ -1,0 +1,203 @@
+.income-container{
+    padding:30px;
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+.income-container h2{
+    margin-bottom:25px;
+    color:#1f2937;
+    font-size:28px;
+    font-weight:700;
+}
+
+.income-form{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+
+.income-form input,
+.income-form select{
+
+    padding:12px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.income-form input:focus,
+.income-form select:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 5px rgba(37,99,235,.3);
+
+}
+
+.income-form button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.income-form button:hover{
+
+    background:#1d4ed8;
+
+}
+
+.income-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+}
+
+.income-table thead{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.income-table th{
+
+    padding:15px;
+
+}
+
+.income-table td{
+
+    padding:14px;
+
+    border-bottom:1px solid #eee;
+
+    text-align:center;
+
+}
+
+.income-table tbody tr:hover{
+
+    background:#f9fafb;
+
+}
+
+.income-table button{
+
+    margin:4px;
+
+    padding:8px 14px;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+}
+
+.income-table button:first-child{
+
+    background:#f59e0b;
+
+    color:white;
+
+}
+
+.income-table button:last-child{
+
+    background:#ef4444;
+
+    color:white;
+
+}
+
+.income-table button:hover{
+
+    opacity:.9;
+
+}
+
+@media(max-width:768px){
+
+.income-container{
+
+padding:15px;
+
+}
+
+.income-form{
+
+grid-template-columns:1fr;
+
+}
+
+.income-table{
+
+display:block;
+
+overflow-x:auto;
+
+}
+
+}
+
+.page-header{
+
+    margin-bottom:25px;
+
+}
+
+.page-header h2{
+
+    margin:0;
+
+    color:#111827;
+
+}
+
+.page-header p{
+
+    color:#6b7280;
+
+    margin-top:5px;
+
+}
